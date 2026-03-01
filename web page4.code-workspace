@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../web page4"
+		},
+		{
+			"path": "../../devine.html/web page"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "web page4",
+		"liveServer.settings.port": 5501
+	}
+}

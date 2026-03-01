@@ -1,0 +1,174 @@
+.main{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    padding-left: 10px;
+
+    
+}
+.ggff{
+   color: white;
+   text-decoration: none;
+   font-size: px;
+}
+
+.ggff1{
+   height: 150px;
+   width: 150px;
+}
+.main1{
+    display: flex;
+    justify-content: space-evenly;   
+    
+    background-color: black;
+    height: 40px;
+    
+    
+}
+.gree{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    
+   
+}
+.gfgf{
+    background-color: black;
+    color: white;
+    border-width: 0px;
+    font-size: 15px;
+    border-radius: 10px;
+    
+}
+
+.main3{
+    background-size: cover;
+    background-image:url(img3.jpg);
+    height: 700px;
+    background-attachment: fixed;
+}
+.mmss{
+    text-align: center;
+    font-size: 100px;
+    color: white;
+    padding-top: 250px;
+    font-style: italic;
+    font-weight: 900;
+}
+.mmss1{
+    text-align: center;
+    color:white;
+    padding-top: 50px;
+    font-weight: 700;
+    font-size: 30px;
+    
+}
+
+.main4{
+    height: 650px;
+    display: flex;
+    justify-content:center;        
+}
+.animal1{
+    height: 500px;
+}
+.ani-text{
+    padding-top: 80px;
+    font-size: 20px;
+}
+.button1{
+    height: 50px;
+    width: 120px;
+    background-color:rgb(57, 87, 208);
+    color:white
+}
+.main5{
+    height: 700px;
+    display: flex   ;
+    background-color: #0f0f0f;
+    display: flex;
+    justify-content: space-between;
+}
+
+.imgtig{
+    height: 700px;
+  
+}
+.data{
+    width: 300px;
+    height: 30px;
+     border-radius: 10px;  
+     background-color: #444444; 
+     color: white !important  ;
+}
+.data::placeholder{
+    color:white
+    }
+
+.tyty{
+   margin-right: 200px;
+    margin-top: 230px;
+    color: white;
+}
+.space{
+    height: 50px;
+}
+.textmain{
+    text-align: center;
+    font-size: 30px;
+    color: rgb(236, 236, 53);
+}
+.button3{
+     width: 310px;
+    height: 30px;
+    background-color: rgb(140, 140, 13);
+    color:white;
+    border-radius: 10px;    
+    
+}
+
+.footer1{
+    height:150px;
+    
+    display:flex;
+    justify-content: center;
+    background-color: #324452;
+    
+    
+}
+.headerimg{
+    height: 150px;
+   width: 150px;
+   
+  
+   
+   
+}
+.hghg{
+    padding-top: 50px;
+    width: 150px;
+     text-decoration: none;
+     font-size: 25px;
+     color: white;
+    
+}
+.footer{
+     height:100px;
+     
+
+}
+.footer3{
+   
+    
+   height: 100px;
+    
+    display:flex;
+    
+    justify-content: center;
+    background-color: #324452;
+    text-decoration: none;
+     font-size: 30px;
+     color: white;
+     padding-bottom: 60px;
+    
+}
